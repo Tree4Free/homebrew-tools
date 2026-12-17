@@ -1,23 +1,23 @@
 class VideoHasher < Formula
   desc "Compute vPDQ perceptual hashes of videos"
   homepage "https://github.com/Tree4Free/video-hasher"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     # One universal binary for Apple Silicon and Intel.
-    url "https://github.com/Tree4Free/video-hasher/releases/download/v0.1.0/video-hasher-universal-apple-darwin.tar.gz"
-    sha256 "1410db3757fcc02251119ccda01fbd8fdfc165759cc0d675c165d91e232876ba"
+    url "https://github.com/Tree4Free/video-hasher/releases/download/v0.1.1/video-hasher-universal-apple-darwin.tar.gz"
+    sha256 "f25a9e50ad6fd9eb0426b7c65cb0e40b014c02ad1522339511ba3ea442625abc"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Tree4Free/video-hasher/releases/download/v0.1.0/video-hasher-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cca1180859a47a1058a2646dd315cdbfb6e291b6532047d0fbdff30f3c282310"
+      url "https://github.com/Tree4Free/video-hasher/releases/download/v0.1.1/video-hasher-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "13a0865de33916f57674fcd7db56e444bbbab782d5e0ebd030be5b3d0567f159"
     end
     on_arm do
-      url "https://github.com/Tree4Free/video-hasher/releases/download/v0.1.0/video-hasher-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6710667b61ce26033a02e596f95a6a47a1ecb98e9060d500e2b30c386f2b096b"
+      url "https://github.com/Tree4Free/video-hasher/releases/download/v0.1.1/video-hasher-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3070013164413946e837166d8ceabe60b34b22694b87d39aa7d2e6641679634f"
     end
   end
 
