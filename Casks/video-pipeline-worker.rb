@@ -1,6 +1,6 @@
 cask "video-pipeline-worker" do
-  version "0.1.0,126"
-  sha256 "6e31a6edf8cc851547e5b407845316dad61386b67cc42983c8c9c62477e4136b"
+  version "0.1.0,128"
+  sha256 "69d53c57278c712662b3ef7f1898b0457be70cf2a12d587f26b6d9baed8456b8"
 
   url "https://github.com/Tree4Free/video-pipeline/releases/download/worker-app-v#{version.csv.first}-build.#{version.csv.second}/VideoPipelineWorker-macos-arm64.zip"
   name "Video Pipeline Worker"
